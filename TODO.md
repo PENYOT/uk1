@@ -1,0 +1,5 @@
+- [ ] Restrict akun.php to show only logged-in user's photos and albums.
+- [ ] Update queries in akun.php to filter by UserID from session.
+- [ ] Update total counts to be user-specific.
+- [ ] Update album selection in upload modal to show only user's albums.
+- [ ] Update store.php for foto to use session UserID.
